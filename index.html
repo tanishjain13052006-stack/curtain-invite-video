@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curtain Tap Reveal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="tapArea">
+
+  <!-- REAL CURTAIN OPENING VIDEO -->
+  <video id="curtainVideo" playsinline muted preload="auto">
+    <source src="curtain.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+
+  <!-- BACKGROUND MUSIC (PLAYS AFTER TAP) -->
+  <audio id="bgMusic" preload="auto">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- TAP HINT -->
+  <div class="tap">Tap anywhere to open</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
